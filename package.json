@@ -2,9 +2,13 @@
   "name": "assignment-01",
   "version": "1.0.0",
   "main": "index.js",
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "ts-node-dev --respawn --transpile-only index.ts"
+    "dev": "node init && ts-node-dev --respawn --transpile-only index.ts"
   },
   "keywords": [],
   "author": "",
